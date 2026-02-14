@@ -1,0 +1,8 @@
+#custom-lizard {
+  min-width: 48px;
+  min-height: 48px;
+  background-image: url("file:///home/forest-terminal/.config/waybar/assets/lizrd.gif");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}

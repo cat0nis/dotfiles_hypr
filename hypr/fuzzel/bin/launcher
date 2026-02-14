@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+DIR="$HOME/.config/hypr"
+
+fuzzel --config=$DIR/fuzzel/fuzzel.ini
